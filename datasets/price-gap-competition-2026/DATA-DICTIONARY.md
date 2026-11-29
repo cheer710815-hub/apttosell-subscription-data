@@ -50,3 +50,19 @@
 | `prime` | Model-ready prime-Seoul indicator. |
 
 Reserved external-control fields are retained in the schema but are not treated as populated baseline controls unless values are explicitly present and verified.
+
+### Price-merit units and interpretation
+
+The `price_margin_pct_10y` and `price_margin_pct_5y` fields use the following formula:
+
+Price merit = (comparison transaction median − presale price) / comparison transaction median.
+
+Despite the `_pct` suffix, values are stored as decimal ratios. Multiply by 100 for percentage display. A stored value of 0.10 represents 10% price merit.
+
+Missing values must not be interpreted as zero.
+
+These fields differ from the separate Relative Price Gap (RPG) dataset, which uses the presale price as its denominator.
+
+The metrics describe observed relative prices and do not establish investment returns or causal effects.
+
+**Documentation verification (2026-11-29):** The formula was checked against all available values in the 153-project main sample and the 168-project sensitivity sample. No discrepancies exceeded a decimal-ratio tolerance of 0.000001. The original datasets and research results remain unchanged.
