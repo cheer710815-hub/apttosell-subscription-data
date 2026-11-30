@@ -422,6 +422,27 @@ Public files:
 
 ## Dataset — 2026 분양가 괴리율 × 1순위 청약 경쟁률
 
+### Current release — Presale Price Merit and First-Priority Competition, 2025–2026 (v1.0)
+
+The current v1.0 release expands the historical 62-project v0.1 study into a 2025–2026 observational analysis.
+
+- Main analytical sample: 153 projects (2025: 89; 2026: 64)
+- Sensitivity sample: 168 projects
+- Release date: 2026-10-09
+- Historical version DOI: 10.5281/zenodo.23258478 (current accessibility unverified)
+- [Research article](https://apttosell.com/presale-price-gap-subscription-competition-2026/)
+- [Main analytical CSV — 153 projects](./datasets/price-gap-competition-2026/apttosell-price-gap-competition-2025-2026-v1.0.csv)
+- [Sensitivity CSV — 168 projects](./datasets/price-gap-competition-2026/apttosell-price-gap-competition-2025-2026-v1.0-sensitivity.csv)
+- [Methodology](./datasets/price-gap-competition-2026/METHODOLOGY.md)
+- [Data dictionary and ratio units](./datasets/price-gap-competition-2026/DATA-DICTIONARY.md)
+- [Research results](./datasets/price-gap-competition-2026/RESULTS-v1.0.md)
+
+Price merit is measured relative to the comparison transaction median. The CSV stores decimal ratios; multiply by 100 for percentage display.
+
+This observational study does not establish causality or guaranteed investment returns. Cite the specific version actually used.
+
+### Historical release — v0.1 (62 projects)
+
 AptToSell의 84㎡ 분양가 괴리율 공개표본 62개 프로젝트를 프로젝트 단위 1순위 청약 경쟁률 데이터와 연결한 파생 분석입니다.
 
 - Linked projects: **62 / 62**
